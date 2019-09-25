@@ -2,7 +2,7 @@
 
 ## Getting Started
 
-This is a simple application in plain JavaScript using the model-view-controller (MVC) architectural pattern.
+This is a simple to-do app in vanilla JavaScript using the model-view-controller (MVC) architectural pattern.
 
 MVC is one possible pattern for organizing your code. It's a popular one.
 
