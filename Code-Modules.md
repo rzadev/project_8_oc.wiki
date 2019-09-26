@@ -65,6 +65,42 @@ Returns a count of all todos
 
 `Model.prototype.getCount = function (callback) {}`
 
+## view.js
+
+View that abstracts away the browser's DOM completely.
+
+`function View(template) {}`
+
+It has two simple entry points:
+
+`bind(eventName, handler)`
+
+Takes a todo application event and registers the handler
+
+`render(command, parameterObject)`
+
+Renders the given command with the options
+
+
+## controller.js
+Takes a model and view and acts as the controller between them.
+
+@param {object} model: the model instance.
+
+@param {object} view: the view instance.
+
+`function Controller(model, view) {}`
+
+
+
+
+
+
+
+
+
+
+
 
 
 
