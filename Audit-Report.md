@@ -50,7 +50,7 @@ Summary from the total loading duration:
 
 ![to-do app lighthouse performance](https://cdn1.imggmi.com/uploads/2019/9/28/16ffebc3666ad2e59d1b5278adb7f98b-full.jpg)
 
-The performance score is almost perfect because currently the to-do app is not using any external resources and the functionality of the app is very limited. 
+The performance score is almost perfect because currently the to-do app is not using any external resources and the functionality of the app is very limited. To optimize performance when scaling this to-do app we have to limit the usage of external resources. For example, we don't need to use jQUery and jQuery UI.
 
 This application took 538 ms to load. There were 15 requests to handle internal resources and 103 KB data retrieved through the network. The total size of the resources is 114 KB. The DOM content loading time was 476 ms.
 
