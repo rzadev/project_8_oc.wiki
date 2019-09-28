@@ -1,6 +1,8 @@
-The purpose of this report is to compare the performance of a competitor site (http://todolistme.net/) with the to-do app hosted on ... in order to identify what works well and what doesn't if someday we decide to scale the app with the main focus to resources and functionalities.
+# Performance Audit Report
 
-To perform the audit, we are using the Google Chrome developer tools (Lighthouse).
+The purpose of this report is to compare the performance of a competitor site (http://todolistme.net/) with the to-do app hosted on https://todoapp-oc.000webhostapp.com in order to identify what works well and what doesn't if someday we decide to scale the app with the main focus to resources and functionalities.
+
+To perform the audit, we are using the Google Chrome developer tools (Lighthouse, Network and Performance).
 
 
 ## todolistme.net
@@ -44,9 +46,13 @@ Summary from the total loading duration:
 
 ## to-do app
 
+### Performance score
+
 ![to-do app lighthouse performance](https://cdn1.imggmi.com/uploads/2019/9/28/16ffebc3666ad2e59d1b5278adb7f98b-full.jpg)
 
+The performance score is almost perfect because currently the to-do app is not using any external resources and the functionality of the app is very limited. 
 
+This application took 538 ms to load. There were 15 requests to handle internal resources and 103 KB data retrieved through the network. The total size of the resources is 114 KB. The DOM content loading time was 476 ms.
 
 
 
