@@ -7,32 +7,43 @@ To perform the audit, we are using the Google Chrome developer tools (Lighthouse
 
 ### Performance score
 
-![todolistme performance](https://cdn1.imggmi.com/uploads/2019/9/28/ec3a6d2beed14c4a81c65f4c79f32188-full.jpg)
-
-### Performance summary
-
-![Performance summary](https://cdn1.imggmi.com/uploads/2019/9/28/f69960f21f0f23844b834fa8f485e8dd-full.jpg)
+![todolistme performance](https://cdn1.imggmi.com/uploads/2019/9/28/9e6735576bafc31629593722e1d3f883-full.jpg)
 
 These are the external resources used by this application:
 
-* apis.google.com (2.09 s)
+* apis.google.com (504 ms)
 
-* code.jquery.com (549 ms)
+* adservice.google.com 117 ms
 
-* connect.facebook.net (1.38 s)
+* code.jquery.com (653 ms)
 
-* fonts.googleapis.com (971 ms)
+* connect.facebook.net (646 ms)
 
-* pagead2.googlesyndication.com (2.29 s)
+* fonts.googleapis.com (110 ms)
 
-* platform.twitter.com (209 ms)
+* pagead2.googlesyndication.com (239 ms)
 
-* www.google-analytics.com (2.17 s)
+* platform.twitter.com (132 ms)
 
-* www.googletagservices.com (252 ms)
+* google-analytics.com (145 ms)
 
-This application took 7.7 s to load. There were 114 requests to handle external and internal resources and 2.1 MB data retrieved through the network. The total size of the resources is 4.0 MB. The DOM content loading time was 3.19 s.
+* googletagservices.com (205 ms)
+
+This application took 4.63 s to load. There were 91 requests to handle external and internal resources and 3.5 MB data retrieved through the network. The total size of the resources is 4.0 MB. The DOM content loading time was 2.29 s.
 
 Summary from the total loading duration:
+
+* code.jquery.com took 653 ms duration.
+
+* There is a major slowness detected when calling apis.google.com for service called fast button. which is identified as 305 ms with 2.3 KB in size.
+
+* apis.google.com took around 504 ms for sending fast button service.
+
+* connect.facebook.net took 646 ms duration.
+
+
+
+
+
 
 
