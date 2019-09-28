@@ -34,7 +34,7 @@ View that abstracts away the browser's DOM completely.
 
 Takes a model and view and acts as the controller between them.
 
-Constructor parameter:
+Constructor parameters:
 
 * {object} model: the model instance.
 
@@ -47,7 +47,7 @@ Constructor parameter:
 
 Creates a new client-side storage object and will create an empty collection if no collection already exists.
 
-Constructor parameter:
+Constructor parameters:
 
 * {string} name: the name of our DB we want to use
 
