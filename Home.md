@@ -2,9 +2,7 @@
 
 ## Getting Started
 
-This is a simple to-do app in vanilla JavaScript using the model-view-controller (MVC) architectural pattern.
-
-MVC is one possible pattern for organizing your code. It's a popular one.
+This is a simple to-do app in vanilla JavaScript using the model-view-controller (MVC) architectural pattern. MVC is one possible pattern for organizing your code.
 
 * Model - Manages the data of an application
 * View - A visual representation of the model
