@@ -7,27 +7,27 @@ To perform the audit, we are using the Google Chrome developer tools (Lighthouse
 
 ### Performance score
 
-![todolistme performance](https://cdn1.imggmi.com/uploads/2019/9/28/9e6735576bafc31629593722e1d3f883-full.jpg)
+![todolistme lighthouse performance](https://cdn1.imggmi.com/uploads/2019/9/28/9e6735576bafc31629593722e1d3f883-full.jpg)
 
 These are the external resources used by this application:
 
-* apis.google.com (504 ms)
+* apis.google.com
 
-* adservice.google.com 117 ms
+* adservice.google.com
 
-* code.jquery.com (653 ms)
+* code.jquery.com
 
-* connect.facebook.net (646 ms)
+* connect.facebook.net
 
-* fonts.googleapis.com (110 ms)
+* fonts.googleapis.com
 
-* pagead2.googlesyndication.com (239 ms)
+* pagead2.googlesyndication.com
 
-* platform.twitter.com (132 ms)
+* platform.twitter.com
 
-* google-analytics.com (145 ms)
+* google-analytics.com
 
-* googletagservices.com (205 ms)
+* googletagservices.com
 
 This application took 4.63 s to load. There were 91 requests to handle external and internal resources and 3.5 MB data retrieved through the network. The total size of the resources is 4.0 MB. The DOM content loading time was 2.29 s.
 
@@ -40,6 +40,11 @@ Summary from the total loading duration:
 * apis.google.com took around 504 ms for sending fast button service.
 
 * connect.facebook.net took 646 ms duration.
+
+
+## to-do app
+
+![to-do app lighthouse performance](https://cdn1.imggmi.com/uploads/2019/9/28/16ffebc3666ad2e59d1b5278adb7f98b-full.jpg)
 
 
 
