@@ -1,4 +1,4 @@
-# OC Project 8 Documentation (todo-app)
+# OC Project 8 Documentation (to-do app)
 
 ## Getting Started
 
