@@ -2,7 +2,7 @@
 
 The purpose of this report is to compare the performance of a competitor site (http://todolistme.net/) with the to-do app hosted on https://todoapp-oc.000webhostapp.com in order to identify what works well and what doesn't if someday we decide to scale the app with the main focus to resources and functionalities.
 
-To perform the audit, we are using the Google Chrome developer tools (Lighthouse, Network and Performance).
+To perform the audit, we are using the Google Chrome developer tools (Audits, Network and Performance).
 
 
 ## todolistme.net
@@ -53,8 +53,3 @@ Summary from the total loading duration:
 The performance score is almost perfect because currently the to-do app is not using any external resources and the functionality of the app is very limited. To optimize performance when scaling this to-do app we have to limit the usage of external resources. For example, we don't need to use jQUery and jQuery UI.
 
 This application took 538 ms to load. There were 15 requests to handle internal resources and 103 KB data retrieved through the network. The total size of the resources is 114 KB. The DOM content loading time was 476 ms.
-
-
-
-
-
