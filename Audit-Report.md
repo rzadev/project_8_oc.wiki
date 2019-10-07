@@ -176,7 +176,37 @@ This is the opportunity to improve the semantics of the controls in your applica
 
 These checks validate the aspects of a Progressive Web App
 
+**Fast and reliable**
 
+* Page load is fast enough on mobile networks
+
+* Current page does not respond with a 200 when offline
+
+* start_url does not respond with a 200 when offline
+
+**Installable**
+
+* Uses HTTPS
+
+* Does not register a service worker that controls page and start_url
+
+* Web app manifest does not meet the installability requirements
+
+**PWA Optimized**
+
+* Does not redirect HTTP traffic to HTTPS
+
+* Is not configured for a custom splash screen
+
+* Does not set an address-bar theme color
+
+* Content is not sized correctly for the viewport
+
+* Does not have a <meta name="viewport"> tag with width or initial-scale
+
+* Contains some content when JavaScript is not available
+
+* Does not provide a valid apple-touch-icon
 
 
 
