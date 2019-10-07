@@ -53,7 +53,7 @@ These suggestions can help the page load faster.
 
 * Remove unused CSS
 
-**Accessibility score**
+### Accessibility score: 38
 
 These checks highlight opportunities to improve the accessibility of your web app. Only a subset of accessibility issues can be automatically detected so manual testing is also encouraged.
 
@@ -85,9 +85,7 @@ This is the opportunity to improve the interpretation of the content by users in
 
 * <html> element does not have a [lang] attribute
 
-### Best Practices score
-
-
+### Best Practices score: 69
 
 **Issues:**
 
@@ -146,7 +144,7 @@ The performance score is almost perfect because currently the to-do app is not u
 
 This application took 538 ms to load. There were 15 requests to handle internal resources and 103 KB data retrieved through the network. The total size of the resources is 114 KB. The DOM content loading time was 476 ms.
 
-### Accessibility score
+### Accessibility score: 66
 
 These checks highlight opportunities to improve the accessibility of your web app. Only a subset of accessibility issues can be automatically detected so manual testing is also encouraged.
 
@@ -162,9 +160,7 @@ This is the opportunity to improve the semantics of the controls in your applica
 
 * Form elements do not have associated labels
 
-### Best Practices score
-
-
+### Best Practices score: 85
 
 **Issues:**
 
