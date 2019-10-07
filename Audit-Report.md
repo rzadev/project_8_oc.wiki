@@ -2,7 +2,7 @@
 
 The purpose of this report is to compare the performance of a competitor site (http://todolistme.net/) with the to-do app hosted on https://todoapp-oc.000webhostapp.com in order to identify what works well and what doesn't if someday we decide to scale the app with the main focus to resources and functionalities.
 
-To perform the audit, Iam using https://web.dev/measure and Google Chrome developer tools (Audits, Network, and Performance).
+To perform the audit, I am using https://web.dev/measure and Google Chrome developer tools (Audits, Network, and Performance).
 
 
 ## todolistme.net
