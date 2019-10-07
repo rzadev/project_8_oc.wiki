@@ -43,7 +43,7 @@ Summary from the total loading duration:
 
 * connect.facebook.net took 646 ms duration.
 
-### Opportunities
+**Opportunities**
 
 These suggestions can help the page load faster.
 
@@ -53,23 +53,23 @@ These suggestions can help the page load faster.
 
 * Remove unused CSS
 
-### Accessibility score
+**Accessibility score**
 
 These checks highlight opportunities to improve the accessibility of your web app. Only a subset of accessibility issues can be automatically detected so manual testing is also encouraged.
 
-### Contrast
+**Contrast**
  
 This is the opportunity to improve the legibility of the content.
 
 * Background and foreground colors do not have a sufficient contrast ratio.
 
-### Best practices
+**Best practices**
 
 This item highlights common accessibility best practices.
 
 * [id] attributes on the page are not unique
 
-### Names and labels
+**Names and labels**
 
 These are opportunities to improve the semantics of the controls in the application. This may enhance the experience for users of assistive technology, like a screen reader.
 
@@ -79,7 +79,7 @@ These are opportunities to improve the semantics of the controls in the applicat
 
 * Form elements do not have associated labels
 
-### Internationalization and localization
+**Internationalization and localization**
 
 This is the opportunity to improve the interpretation of the content by users in different locales.
 
@@ -89,7 +89,7 @@ This is the opportunity to improve the interpretation of the content by users in
 
 
 
-### Issues:
+**Issues:**
 
 * Does not use HTTPS 
 
@@ -98,6 +98,43 @@ This is the opportunity to improve the interpretation of the content by users in
 * Includes front-end JavaScript libraries with known security vulnerabilities
 
 * Browser errors were logged to the console
+
+### Progressive Web App 
+
+These checks validate the aspects of a Progressive Web App
+
+**Fast and reliable**
+
+* Page load is not fast enough on mobile networks
+
+* Current page does not respond with a 200 when offline
+
+* start_url does not respond with a 200 when offline
+
+**Installable**
+
+* Does not use HTTPS
+
+* Does not register a service worker that controls page and start_url
+
+* Web app manifest does not meet the installability requirements
+
+**PWA Optimized**
+
+* Does not redirect HTTP traffic to HTTPS
+
+* Is not configured for a custom splash screen
+
+* Does not set an address-bar theme color
+
+* Content is not sized correctly for the viewport
+
+* Does not have a <meta name="viewport"> tag with width or initial-scale
+
+* Contains some content when JavaScript is not available
+
+* Does not provide a valid apple-touch-icon
+
 
 ## to-do app
 
@@ -113,13 +150,13 @@ This application took 538 ms to load. There were 15 requests to handle internal 
 
 These checks highlight opportunities to improve the accessibility of your web app. Only a subset of accessibility issues can be automatically detected so manual testing is also encouraged.
 
-### Contrast
+**Contrast**
  
 This is the opportunity to improve the legibility of the content.
 
 * Background and foreground colors do not have a sufficient contrast ratio.
 
-### Names and labels
+**Names and labels**
 
 This is the opportunity to improve the semantics of the controls in your application. This may enhance the experience for users of assistive technology, like a screen reader.
 
@@ -129,11 +166,15 @@ This is the opportunity to improve the semantics of the controls in your applica
 
 
 
-### Issues:
+**Issues:**
 
 * Links to cross-origin destinations are unsafe
 
 * Browser errors were logged to the console
+
+### Progressive Web App 
+
+These checks validate the aspects of a Progressive Web App
 
 
 
