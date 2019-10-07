@@ -2,7 +2,7 @@
 
 The purpose of this report is to compare the performance of a competitor site (http://todolistme.net/) with the to-do app hosted on https://todoapp-oc.000webhostapp.com in order to identify what works well and what doesn't if someday we decide to scale the app with the main focus to resources and functionalities.
 
-To perform the audit, we are using the Google Chrome developer tools (Audits, Network and Performance).
+To perform the audit, Iam using https://web.dev/measure and Google Chrome developer tools (Audits, Network, and Performance).
 
 
 ## todolistme.net
@@ -55,15 +55,17 @@ These suggestions can help the page load faster.
 
 ### Accessibility score
 
+These checks highlight opportunities to improve the accessibility of your web app. Only a subset of accessibility issues can be automatically detected so manual testing is also encouraged.
+
 ### Contrast
  
-These are opportunities to improve the legibility of the content.
+This is the opportunity to improve the legibility of the content.
 
 * Background and foreground colors do not have a sufficient contrast ratio.
 
 ### Best practices
 
-These items highlight common accessibility best practices.
+This item highlights common accessibility best practices.
 
 * [id] attributes on the page are not unique
 
@@ -79,7 +81,7 @@ These are opportunities to improve the semantics of the controls in the applicat
 
 ### Internationalization and localization
 
-These are opportunities to improve the interpretation of the content by users in different locales.
+This is the opportunity to improve the interpretation of the content by users in different locales.
 
 * <html> element does not have a [lang] attribute
 
@@ -106,3 +108,36 @@ These are opportunities to improve the interpretation of the content by users in
 The performance score is almost perfect because currently the to-do app is not using any external resources and the functionality of the app is very limited. To optimize performance when scaling this to-do app we have to limit the usage of external resources. For example, we don't need to use jQuery and jQuery UI.
 
 This application took 538 ms to load. There were 15 requests to handle internal resources and 103 KB data retrieved through the network. The total size of the resources is 114 KB. The DOM content loading time was 476 ms.
+
+### Accessibility score
+
+These checks highlight opportunities to improve the accessibility of your web app. Only a subset of accessibility issues can be automatically detected so manual testing is also encouraged.
+
+### Contrast
+ 
+This is the opportunity to improve the legibility of the content.
+
+* Background and foreground colors do not have a sufficient contrast ratio.
+
+### Names and labels
+
+This is the opportunity to improve the semantics of the controls in your application. This may enhance the experience for users of assistive technology, like a screen reader.
+
+* Form elements do not have associated labels
+
+### Best Practices score
+
+
+
+### Issues:
+
+* Links to cross-origin destinations are unsafe
+
+* Browser errors were logged to the console
+
+
+
+
+
+
+
