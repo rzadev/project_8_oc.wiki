@@ -127,11 +127,11 @@ These checks validate the aspects of a Progressive Web App
 
 * Content is not sized correctly for the viewport
 
-* Does not have a <meta name="viewport"> tag with width or initial-scale
+* Does not have a `<meta name="viewport">` tag with width or initial-scale
 
 * Contains some content when JavaScript is not available
 
-* Does not provide a valid apple-touch-icon
+* Does not provide a valid `apple-touch-icon`
 
 
 ## to-do app
@@ -198,11 +198,11 @@ These checks validate the aspects of a Progressive Web App
 
 * Content is not sized correctly for the viewport
 
-* Does not have a <meta name="viewport"> tag with width or initial-scale
+* Does not have a `<meta name="viewport">` tag with width or initial-scale
 
 * Contains some content when JavaScript is not available
 
-* Does not provide a valid apple-touch-icon
+* Does not provide a valid `apple-touch-icon`
 
 
 
