@@ -53,6 +53,8 @@ These suggestions can help the page load faster.
 
 * Remove unused CSS
 
+* Reduce server response times (TTFB)
+
 ### Accessibility score: 38
 
 These checks highlight opportunities to improve the accessibility of your web app. Only a subset of accessibility issues can be automatically detected so manual testing is also encouraged.
@@ -73,9 +75,9 @@ This item highlights common accessibility best practices.
 
 These are opportunities to improve the semantics of the controls in the application. This may enhance the experience for users of assistive technology, like a screen reader.
 
-* <iframe> elements do not have a title
+* `<frame>` or `<iframe>` elements do not have a title
 
-* Image elements do not have [alt] attributes
+* Image elements do not have `[alt]` attributes
 
 * Form elements do not have associated labels
 
@@ -83,19 +85,19 @@ These are opportunities to improve the semantics of the controls in the applicat
 
 This is the opportunity to improve the interpretation of the content by users in different locales.
 
-* <html> element does not have a [lang] attribute
+* `<html>` element does not have a [lang] attribute
 
-### Best Practices score: 69
+### Best Practices score: 71
 
 **Issues:**
 
 * Does not use HTTPS 
 
+* Does not use HTTP/2 for all of its resources 
+
 * Uses document.write()
 
 * Includes front-end JavaScript libraries with known security vulnerabilities
-
-* Browser errors were logged to the console
 
 ### Progressive Web App 
 
@@ -127,7 +129,7 @@ These checks validate the aspects of a Progressive Web App
 
 * Content is not sized correctly for the viewport
 
-* Does not have a `<meta name="viewport">` tag with width or initial-scale
+* Does not have a `<meta name="viewport">` tag with `width` or `initial-scale`
 
 * Contains some content when JavaScript is not available
 
@@ -146,7 +148,7 @@ This application took 538 ms to load. There were 15 requests to handle internal 
 
 ### Accessibility score: 66
 
-These checks highlight opportunities to improve the accessibility of your web app. Only a subset of accessibility issues can be automatically detected so manual testing is also encouraged.
+These checks highlight opportunities to improve the accessibility of the web app. Only a subset of accessibility issues can be automatically detected so manual testing is also encouraged.
 
 **Contrast**
  
@@ -160,7 +162,7 @@ This is the opportunity to improve the semantics of the controls in your applica
 
 * Form elements do not have associated labels
 
-### Best Practices score: 85
+### Best Practices score: 86
 
 **Issues:**
 
@@ -198,7 +200,7 @@ These checks validate the aspects of a Progressive Web App
 
 * Content is not sized correctly for the viewport
 
-* Does not have a `<meta name="viewport">` tag with width or initial-scale
+* Does not have a `<meta name="viewport">` tag with width or `initial-scale`
 
 * Contains some content when JavaScript is not available
 
