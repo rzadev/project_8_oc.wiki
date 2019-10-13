@@ -141,7 +141,7 @@ These checks validate the aspects of a Progressive Web App
 
 ![to-do app lighthouse performance](https://cdn1.imggmi.com/uploads/2019/10/13/cdcb9716c253c80c3adfdfd4e9dda921-full.jpg)
 
-The performance score is almost perfect because currently the to-do app is not using any external resources and the functionality of the app is very limited. To optimize performance when scaling this to-do app we have to limit the usage of external resources. For example, we don't need to use jQuery and jQuery UI.
+The performance score is perfect because currently the to-do app is not using any external resources and the functionality of the app is very limited. To optimize performance when scaling this to-do app we have to limit the usage of external resources. For example, we don't need to use jQuery and jQuery UI.
 
 This application took 538 ms to load. There were 15 requests to handle internal resources and 103 KB data retrieved through the network. The total size of the resources is 114 KB. The DOM content loading time was 476 ms.
 
