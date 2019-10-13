@@ -8,7 +8,7 @@ To perform the audit, I am using Google Chrome developer tools (Audits, Network,
 
 ### Performance score
 
-![todolistme lighthouse performance](https://cdn1.imggmi.com/uploads/2019/9/28/9e6735576bafc31629593722e1d3f883-full.jpg)
+![todolistme lighthouse performance](https://cdn1.imggmi.com/uploads/2019/10/13/d9939462daf8ac166c913c8555b85093-full.jpg)
 
 These are the external resources used by this application:
 
@@ -139,7 +139,7 @@ These checks validate the aspects of a Progressive Web App
 
 ### Performance score
 
-![to-do app lighthouse performance](https://cdn1.imggmi.com/uploads/2019/9/28/16ffebc3666ad2e59d1b5278adb7f98b-full.jpg)
+![to-do app lighthouse performance](https://cdn1.imggmi.com/uploads/2019/10/13/cdcb9716c253c80c3adfdfd4e9dda921-full.jpg)
 
 The performance score is almost perfect because currently the to-do app is not using any external resources and the functionality of the app is very limited. To optimize performance when scaling this to-do app we have to limit the usage of external resources. For example, we don't need to use jQuery and jQuery UI.
 
